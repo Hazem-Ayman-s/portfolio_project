@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Doe - Call Center Specialist Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tw-elements/css/tw-elements.min.css" />
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#01005E',
+                        secondary: '#22267B',
+                        accent: '#28518A',
+                        success: '#17B794'
+                    },
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif'],
+                        'cairo': ['Cairo', 'sans-serif']
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-in-out',
+                        'slide-in': 'slideIn 0.5s ease-out',
+                        'bounce-slow': 'bounce 2s infinite'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="font-poppins bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300"
+    dir="ltr">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/90 dark:bg-gray-900/90 backdrop-blur-md z-50 shadow-lg rounded-b-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-2xl font-bold text-primary dark:text-success">
+                    John Doe
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex space-x-8 rtl:space-x-reverse">
+                    <a href="#home" class="hover:text-primary dark:hover:text-success transition-colors" data-en="Home"
+                        data-ar="الرئيسية">Home</a>
+                    <a href="#about" class="hover:text-primary dark:hover:text-success transition-colors"
+                        data-en="About" data-ar="حولي">About</a>
+                    <a href="#skills" class="hover:text-primary dark:hover:text-success transition-colors"
+                        data-en="Skills" data-ar="المهارات">Skills</a>
+                    <a href="#experience" class="hover:text-primary dark:hover:text-success transition-colors"
+                        data-en="Experience" data-ar="الخبرة">Experience</a>
+                    <a href="#contact" class="hover:text-primary dark:hover:text-success transition-colors"
+                        data-en="Contact" data-ar="التواصل">Contact</a>
+                </div>
+
+                <!-- Language & Dark Mode Toggle & Mobile Menu -->
+                <div class="flex items-center space-x-4 rtl:space-x-reverse">
+                    <button id="langToggle"
+                        class="p-2 rounded-lg bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+                        <span class="font-semibold text-sm">العربية</span>
+                    </button>
+                    <button id="darkModeToggle"
+                        class="p-2 rounded-lg bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">
+                        <i class="fas fa-moon dark:hidden"></i>
+                        <i class="fas fa-sun hidden dark:block"></i>
+                    </button>
+
+                    <!-- Mobile Menu Button -->
+                    <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg bg-gray-200 dark:bg-gray-700">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden hidden bg-white dark:bg-gray-900 border-t dark:border-gray-700">
+            <div class="px-4 py-2 space-y-2">
+                <a href="#home" class="block py-2 hover:text-primary dark:hover:text-success transition-colors"
+                    data-en="Home" data-ar="الرئيسية">Home</a>
+                <a href="#about" class="block py-2 hover:text-primary dark:hover:text-success transition-colors"
+                    data-en="About" data-ar="حولي">About</a>
+                <a href="#skills" class="block py-2 hover:text-primary dark:hover:text-success transition-colors"
+                    data-en="Skills" data-ar="المهارات">Skills</a>
+                <a href="#experience" class="block py-2 hover:text-primary dark:hover:text-success transition-colors"
+                    data-en="Experience" data-ar="الخبرة">Experience</a>
+                <a href="#contact" class="block py-2 hover:text-primary dark:hover:text-success transition-colors"
+                    data-en="Contact" data-ar="التواصل">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home"
+        class="min-h-screen flex items-center justify-center bg-gradient-to-br from-primary via-secondary to-accent text-white">
+        <div class="text-center px-4 animate-fade-in">
+            <div class="mb-8">
+                <div
+                    class="w-32 h-32 mx-auto mb-6 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center text-6xl animate-bounce-slow">
+                    <i class="fas fa-headset"></i>
+                </div>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-bold mb-4" data-en="John Doe" data-ar="جون دو">John Doe
+                Zinhom Teleb</h1>
+            <p class="text-xl md:text-2xl mb-8 opacity-90" data-en="Call Center Specialist with 2+ Years Experience"
+                data-ar="أخصائي مركز اتصال مع أكثر من عامين من الخبرة">Call Center Specialist with 2+ Years Experience
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact"
+                    class="bg-success hover:bg-success/80 text-white px-8 py-3 rounded-full font-semibold transition-all transform hover:scale-105 inline-flex items-center justify-center">
+                    <i class="fas fa-envelope mr-2 rtl:ml-2 rtl:mr-0"></i> <span data-en="Contact Me"
+                        data-ar="تواصل معي">Contact Me</span>
+                </a>
+                <button onclick="downloadResume()"
+                    class="bg-white/20 hover:bg-white/30 text-white px-8 py-3 rounded-full font-semibold transition-all transform hover:scale-105 inline-flex items-center justify-center backdrop-blur-sm">
+                    <i class="fas fa-download mr-2 rtl:ml-2 rtl:mr-0"></i> <span data-en="Download Resume"
+                        data-ar="تحميل السيرة الذاتية">Download Resume</span>
+                </button>
+            </div>
+            <div class="mt-12 animate-bounce">
+                <a href="#about" class="text-white/70 hover:text-white transition-colors">
+                    <i class="fas fa-chevron-down text-2xl"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50 dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="animate-on-scroll order-2 md:order-1 rtl:md:order-2">
+                    <div
+                        class="w-80 h-80 mx-auto bg-gradient-to-br from-primary to-success rounded-full flex items-center justify-center text-white text-8xl shadow-2xl hover:scale-110 duration-300">
+                        <img src="photo.webp" alt="John Doe photo" class="rounded-full ">
+                    </div>
+                </div>
+                <div class="animate-on-scroll order-1 md:order-2 rtl:md:order-1">
+                    <h2 class="text-4xl font-bold mb-6 text-primary dark:text-success" data-en="About Me"
+                        data-ar="حولي">About Me</h2>
+                    <p class="text-lg leading-relaxed mb-6"
+                        data-en="I am John Doe, a dedicated call center specialist with over two years of experience in customer service and team leadership. My passion lies in delivering exceptional customer experiences while driving operational excellence."
+                        data-ar="أنا جون دو، أخصائي مركز اتصال مكرس مع أكثر من عامين من الخبرة في خدمة العملاء وقيادة الفريق. شغفي يكمن في تقديم تجارب عملاء استثنائية مع تحقيق التميز التشغيلي.">
+                        I am John Doe, a dedicated call center specialist with over two years of experience in
+                        customer service and team leadership. My passion lies in delivering exceptional customer
+                        experiences while driving operational excellence.
+                    </p>
+                    <p class="text-lg leading-relaxed mb-8"
+                        data-en="Throughout my career, I have consistently exceeded performance targets, mentored new team members, and implemented process improvements that have enhanced overall team productivity and customer satisfaction rates."
+                        data-ar="طوال مسيرتي المهنية، تجاوزت باستمرار أهداف الأداء، ودربت أعضاء الفريق الجدد، ونفذت تحسينات في العمليات أدت إلى تعزيز الإنتاجية الإجمالية للفريق ومعدلات رضا العملاء.">
+                        Throughout my career, I have consistently exceeded performance targets, mentored new team
+                        members, and implemented process improvements that have enhanced overall team productivity and
+                        customer satisfaction rates.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="bg-white dark:bg-gray-700 px-4 py-2 rounded-full shadow-md duration-150">
+                            <span class="text-primary dark:text-success font-semibold" data-en="2+ Years Experience"
+                                data-ar="أكثر من عامين خبرة">2+ Years Experience</span>
+                        </div>
+                        <div class="bg-white dark:bg-gray-700 px-4 py-2 rounded-full shadow-md duration-150">
+                            <span class="text-primary dark:text-success font-semibold" data-en="Team Leadership"
+                                data-ar="قيادة الفريق">Team Leadership</span>
+                        </div>
+                        <div class="bg-white dark:bg-gray-700 px-4 py-2 rounded-full shadow-md duration-150">
+                            <span class="text-primary dark:text-success font-semibold" data-en="Customer Focus"
+                                data-ar="التركيز على العميل">Customer Focus</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-on-scroll">
+                <h2 class="text-4xl font-bold mb-4 text-primary dark:text-success" data-en="Skills & Expertise"
+                    data-ar="المهارات والخبرات">Skills & Expertise</h2>
+                <p class="text-lg text-gray-600 dark:text-gray-300" data-en="Tools and abilities that drive my success"
+                    data-ar="الأدوات والقدرات التي تدفع نجاحي">Tools and abilities that drive my success</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Technical Skills -->
+                <div class="animate-on-scroll">
+                    <h3 class="text-2xl font-semibold mb-8 text-center" data-en="Technical Skills"
+                        data-ar="المهارات التقنية">Technical Skills</h3>
+                    <div class="grid grid-cols-1 gap-4">
+                        <div
+                            class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:scale-105">
+                            <div class="flex items-center rtl:flex-row-reverse rtl:text-right">
+                                <div
+                                    class="w-12 h-12 bg-primary text-white rounded-lg flex items-center justify-center mr-4 rtl:mr-0 rtl:ml-4">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="font-semibold text-lg" data-en="CRM Software"
+                                        data-ar="برامج إدارة علاقات العملاء">CRM Software</h4>
+                                    <p class="text-gray-600 dark:text-gray-300"
+                                        data-en="Advanced proficiency in customer relationship management systems"
+                                        data-ar="إتقان متقدم في أنظمة إدارة علاقات العملاء">Advanced proficiency in
+                                        customer relationship management systems</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:scale-105">
+                            <div class="flex items-center rtl:flex-row-reverse rtl:text-right">
+                                <div
+                                    class="w-12 h-12 bg-secondary text-white rounded-lg flex items-center justify-center mr-4 rtl:mr-0 rtl:ml-4">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="font-semibold text-lg" data-en="Phone Systems" data-ar="أنظمة الهاتف">
+                                        Phone Systems</h4>
+                                    <p class="text-gray-600 dark:text-gray-300"
+                                        data-en="Expert handling of multi-line phone systems and VoIP technology"
+                                        data-ar="خبرة في التعامل مع أنظمة الهاتف متعددة الخطوط وتقنية VoIP">Expert
+                                        handling of multi-line phone systems and VoIP technology</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:scale-105">
+                            <div class="flex items-center rtl:flex-row-reverse rtl:text-right">
+                                <div
+                                    class="w-12 h-12 bg-accent text-white rounded-lg flex items-center justify-center mr-4 rtl:mr-0 rtl:ml-4">
+                                    <i class="fas fa-keyboard"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="font-semibold text-lg" data-en="Data Entry" data-ar="إدخال البيانات">Data
+                                        Entry</h4>
+                                    <p class="text-gray-600 dark:text-gray-300"
+                                        data-en="High-speed and accurate data processing capabilities"
+                                        data-ar="قدرات معالجة البيانات بسرعة عالية ودقة">High-speed and accurate data
+                                        processing capabilities</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="animate-on-scroll">
+                    <h3 class="text-2xl font-semibold mb-8 text-center" data-en="Soft Skills"
+                        data-ar="المهارات الشخصية">Soft Skills</h3>
+                    <div class="grid grid-cols-1 gap-4">
+                        <div
+                            class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:scale-105">
+                            <div class="flex items-center rtl:flex-row-reverse rtl:text-right">
+                                <div
+                                    class="w-12 h-12 bg-success text-white rounded-lg flex items-center justify-center mr-4 rtl:mr-0 rtl:ml-4">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="font-semibold text-lg" data-en="Time Management" data-ar="إدارة الوقت">
+                                        Time Management</h4>
+                                    <p class="text-gray-600 dark:text-gray-300"
+                                        data-en="Excellent ability to prioritize and manage multiple tasks efficiently"
+                                        data-ar="قدرة ممتازة على تحديد الأولويات وإدارة مهام متعددة بكفاءة">Excellent
+                                        ability to prioritize and manage multiple tasks efficiently</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:scale-105">
+                            <div class="flex items-center rtl:flex-row-reverse rtl:text-right">
+                                <div
+                                    class="w-12 h-12 bg-primary text-white rounded-lg flex items-center justify-center mr-4 rtl:mr-0 rtl:ml-4">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="font-semibold text-lg" data-en="Teamwork & Leadership"
+                                        data-ar="العمل الجماعي والقيادة">Teamwork & Leadership</h4>
+                                    <p class="text-gray-600 dark:text-gray-300"
+                                        data-en="Proven track record in team collaboration and mentoring"
+                                        data-ar="سجل حافل في التعاون الجماعي والإرشاد">Proven track record in team
+                                        collaboration and mentoring</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:scale-105">
+                            <div class="flex items-center rtl:flex-row-reverse rtl:text-right">
+                                <div
+                                    class="w-12 h-12 bg-secondary text-white rounded-lg flex items-center justify-center mr-4 rtl:mr-0 rtl:ml-4">
+                                    <i class="fas fa-comments"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="font-semibold text-lg" data-en="Communication" data-ar="التواصل">
+                                        Communication</h4>
+                                    <p class="text-gray-600 dark:text-gray-300"
+                                        data-en="Outstanding verbal and written communication skills"
+                                        data-ar="مهارات تواصل شفهية وكتابية متميزة">Outstanding verbal and written
+                                        communication skills</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-on-scroll">
+                <h2 class="text-4xl font-bold mb-4 text-primary dark:text-success" data-en="Get In Touch"
+                    data-ar="تواصل معي">Get In Touch</h2>
+                <p class="text-lg text-gray-600 dark:text-gray-300"
+                    data-en="Let's discuss how I can contribute to your team"
+                    data-ar="دعنا نناقش كيف يمكنني المساهمة في فريقك">Let's discuss how I can contribute to your team
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="animate-on-scroll order-2 md:order-1 rtl:md:order-2">
+                    <form id="contactForm" class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2 rtl:text-right" data-en="Name"
+                                data-ar="الاسم">Name</label>
+                            <input type="text" id="name" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:ring-2 focus:ring-primary dark:focus:ring-success focus:border-transparent transition-all rtl:text-right">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2 rtl:text-right" data-en="Email"
+                                data-ar="البريد الإلكتروني">Email</label>
+                            <input type="email" id="email" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:ring-2 focus:ring-primary dark:focus:ring-success focus:border-transparent transition-all rtl:text-right">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2 rtl:text-right" data-en="Message"
+                                data-ar="الرسالة">Message</label>
+                            <textarea id="message" required rows="5"
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 focus:ring-2 focus:ring-primary dark:focus:ring-success focus:border-transparent transition-all rtl:text-right"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full bg-gradient-to-r from-primary to-success text-white py-3 rounded-lg font-semibold hover:shadow-lg transition-all transform hover:scale-105 flex items-center justify-center">
+                            <span id="submitText" data-en="Send Message" data-ar="إرسال الرسالة">Send Message</span>
+                            <i id="submitIcon" class="fas fa-paper-plane ml-2 rtl:mr-2 rtl:ml-0"></i>
+                            <div id="loadingSpinner"
+                                class="hidden animate-spin rounded-full h-5 w-5 border-b-2 border-white ml-2 rtl:mr-2 rtl:ml-0">
+                            </div>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="animate-on-scroll order-1 md:order-2 rtl:md:order-1">
+                    <div class="space-y-8">
+                        <div
+                            class="flex items-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-lg rtl:flex-row-reverse duration-150">
+                            <div
+                                class="w-12 h-12 bg-primary text-white rounded-lg flex items-center justify-center mr-4 rtl:mr-0 rtl:ml-4 flex-shrink-0">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="rtl:text-right flex-1">
+                                <h4 class="font-semibold text-lg" data-en="Email" data-ar="البريد الإلكتروني">Email</h4>
+                                <a href="mailto:John Doe@example.com"
+                                    class="text-success hover:text-success/80 transition-colors">John
+                                    Doe@example.com</a>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex items-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-lg rtl:flex-row-reverse duration-150">
+                            <div
+                                class="w-12 h-12 bg-secondary text-white rounded-lg flex items-center justify-center mr-4 rtl:mr-0 rtl:ml-4 flex-shrink-0">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="rtl:text-right flex-1">
+                                <h4 class="font-semibold text-lg" data-en="Location" data-ar="الموقع">Location</h4>
+                                <p class="text-gray-600 dark:text-gray-300"
+                                    data-en="Available for Remote & On-site Opportunities"
+                                    data-ar="متاح للفرص البعيدة والحضورية">Available for Remote & On-site Opportunities
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 text-success" data-en="John Doe" data-ar="جون دو">John Doe</h3>
+                    <p class="text-gray-300"
+                        data-en="Call Center Specialist dedicated to delivering exceptional customer experiences and driving operational excellence."
+                        data-ar="أخصائي مركز اتصال مكرس لتقديم تجارب عملاء استثنائية وتحقيق التميز التشغيلي.">Call
+                        Center Specialist dedicated to delivering exceptional customer experiences and driving
+                        operational excellence.</p>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4" data-en="Connect With Me" data-ar="تواصل معي">Connect With Me
+                    </h4>
+                    <div class="flex space-x-4 rtl:space-x-reverse">
+                        <a href="#" class="text-gray-300 hover:text-blue-400 transition-colors text-xl">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-300 hover:text-pink-400 transition-colors text-xl">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="mailto:John_Doe@example.com"
+                            class="text-gray-300 hover:text-success transition-colors text-xl">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-300" data-en="© 2025 John Doe. All rights reserved."
+                    data-ar="© 2025 جون دو. جميع الحقوق محفوظة.">© 2025 John Doe. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop"
+        class="fixed bottom-8 right-8 w-12 h-12 bg-success text-white rounded-full shadow-lg hover:bg-success/80 transition-all transform hover:scale-110 opacity-0 invisible">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    <script src="app.js"></script>
+</body>
+
+</html>
